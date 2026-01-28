@@ -1,0 +1,48 @@
+@use 'sass:color';
+@use '@/app/styles/mixins' as *;
+@use '@/app/styles/vars' as *;
+
+.btn {
+  @include btn-reset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: toRem(10);
+  padding: toRem(12) toRem(24);
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: toRem(15);
+  width: 100%;
+  transition: opacity 0.2s, background-color 0.2s;
+
+  &--primary {
+    background-color: $primary;
+    color: white;
+
+    &:hover { 
+      background-color: color.adjust($primary, $lightness: 5%); 
+    }
+  }
+
+  &--white {
+    background-color: white;
+    color: black;
+
+    &:hover { 
+      background-color: color.adjust(white, $lightness: -5%); 
+    }
+  }
+
+  &--outline {
+    border: 1px solid #536471;
+    color: white;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+  }
+
+  &:hover { 
+    opacity: 0.9; 
+  }
+}

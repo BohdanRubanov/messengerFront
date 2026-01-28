@@ -1,0 +1,33 @@
+@use '@/app/styles/vars' as *;
+@use '@/app/styles/mixins' as *;
+
+.container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: black;
+}
+
+.leftSide {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  padding: toRem(40); 
+  
+  @media (max-width: toRem(768)) {
+    display: none;
+  }
+}
+
+.rightSide {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  padding: toRem(20);
+  
+  background-color: black; 
+}

@@ -1,0 +1,7 @@
+@use '@/app/styles/vars' as *;
+@use '@/app/styles/mixins' as *;
+
+.page {
+  @include flex-center;
+  padding: 20px;
+}

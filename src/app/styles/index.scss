@@ -1,0 +1,8 @@
+@use 'vars' as *;
+
+body {
+  background-color: $bg-page;
+  color: $text-main;
+  margin: 0;
+  font-family: sans-serif;
+}
